@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+@import "tailwindcss";
+@import "@heroui/styles";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@theme {
+  --font-lora: "Lora", serif;
+}
+::-webkit-scrollbar {
+  width: 1px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #064d27;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
