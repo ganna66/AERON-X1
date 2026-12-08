@@ -9,7 +9,7 @@ function Cards({ feature }) {
     <>
       <div className="flex grow items-center bg-white/30 rounded-3xl dark:bg-green-50/20 md:p-6 border border-default rounded-base shadow-xs flex-col lg:flex-row md:max-w-full">
         {!isLoaded && (
-          <div className="w-50 flex items-center justify-center bg-green-100/90 h-40 rounded-2xl">
+          <div className="w-full h-50 md:h-40 md:w-50  flex items-center justify-center bg-green-100/90 rounded-2xl">
             {" "}
             <div className="flex items-center gap-4 text-2xl">
               <Spinner className="text-success" size="lg" />
